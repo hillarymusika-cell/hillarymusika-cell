@@ -4,7 +4,7 @@
 
 <img src="animation.svg" alt="Welcome animation" width="100%">
 
-<img src="file_0000000087648208a7420e3c7e8fbb51.png" alt="Hillary Musika" width="180" style="border-radius:50%; border:4px solid #30363d;">
+<img src="file_0000000087648208a7420e3c7e8fbb51.png" alt="Hillary Musika" width="180" height="180" style="border-radius:50%; object-fit:cover; border:4px solid #30363d;">
 
 # Hillary Musika
 
